@@ -1,0 +1,202 @@
+ body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #8d69b3;
+    color:white;
+     }
+
+h1{
+    color: #8054a8;
+    font-size: 40px;
+    margin-top:333;
+    text-align: center;
+    margin: 35px;
+} 
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+ img {
+    display: block;
+    margin: 0 auto;
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+  h3 {
+    text-align: center;
+ }
+
+ p {
+    text-align: center;
+    width: 100%;
+}
+
+.profile-title {
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+  hr{
+    margin-top: 25px;
+  }
+
+  #api {
+    text-align: center;
+  }
+
+    #map {
+    width: 90%;
+    height: 400px;
+    margin: 20px auto;
+    border-radius: 15px;
+    }
+
+   .container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 40px auto;
+}
+
+  .section{
+    width: 220px;
+    height: 400px;
+    flex: 0 0 220px;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #f5f0ff;
+    border: 1px solid #8064a2;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+    .section h2{
+        color: #7054A5
+     }
+
+     .section p{
+     color: #8054a8;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;     
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section {
+    width: 250px;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 30px auto;
+}
+
+.section {
+    width: 280px;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #f5f0ff;
+    border: 1px solid #8064a2;
+    border-radius: 15px;
+    text-align: center;
+}
+    
+  .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.container .section {
+    flex: 1;
+    min-width: 0;
+    height: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #f5f0ff;
+    border: 1px solid #8064a2;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.Music {
+    width: 100%;
+    display: block;
+}
+
+#music.section {
+    background-color: #f5f0ff;
+    width: 100%;
+    max-width: 100%;
+    min-height: 500px;
+    height: auto;
+    margin: 0 auto;
+    padding: 40px 25px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#music h2 {
+    color: #76549b;
+}
+
+#music .music-intro {
+    color: #76549b;
+}
+
+#music h3 {
+    color: #76549b;
+}
+
+#music .artist {
+    color: #76549b;
+}
+
+#music .music-note {
+    color: #76549b;
+}
+
+#music video {
+    width: 600px;
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 15px auto;
+}
+
+#music.section {
+    width: 50%;
+    max-width: 50%;
+    min-height: 600px;
+    height: auto;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}

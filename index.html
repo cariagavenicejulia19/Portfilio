@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>My Portfolio</title>
+     <link rel="stylesheet" href="style.css">
+  </head>
+
+<body>
+    <div>
+          <center>
+
+             <h1> Welcome to My Portfolio</h1>
+  
+             <img src="portfolio-bg.png.jpg"width="250" height="280">
+ 
+             <h3>Venice Julia Cariaga</h3>
+             <p>BS Information Technology Student</p>
+  
+
+             <hr width="80%">
+             </center>
+  
+    </div>
+    <div>
+        <div id="api">
+    <h2>My Location</h2>
+    <p>Maturanoc, Guimba, Nueva Ecija</p>
+
+    <div id="map"></div>
+</div>
+
+<script>
+    function initMap() {
+        const location = {
+            lat: 15.625,
+            lng: 120.765
+        };
+
+        const map = new google.maps.Map(
+            document.getElementById("map"), {
+                center: location,
+                zoom: 15
+            }
+        );
+
+        new google.maps.Marker({
+            position: location,
+            map: map,
+            title: "Maturanoc, Guimba, Nueva Ecija"
+        });
+    }
+</script>
+
+<script async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDBMSIdbnqPu27oZ4QFaS6OrMlVEkyiZlk&loading=async&callback=initMap">
+
+</script>
+    </div>
+    <div>
+        <div class="container">
+    
+      <div id="about" class="section">        
+        <h2>About Me</h2>
+
+        <p>
+            Hi, I'm Venice Julia Cariaga,
+            I am a BS Information Technology
+             student at Our Lady of The Scared Heart 
+             College of Guimba, Inc. 
+        </p>
+
+         <p> I am interested in computers, programming, and learning new technologies. </p>
+         <p> My goal is to be come a skillded IT professional in the future. </p>
+     </div>
+
+     
+    <div id="skills" class="section">
+        <h2>My Skills</h2>
+            <p>Python, Java, C++</p>
+            <p> HTML, CSS, </p>
+            <p>Basic computer skilss</p>
+  </div>
+
+    <div id="hobbies" class="section">
+            <h2>My Hobbies</h2>
+
+            <p>Listening to Music</p>
+            <p>Watching Movies</p>
+            <p>Learning New Things</p>
+            <p>Using Computers</p>
+        </div>
+
+
+
+    </div>
+    <div class="Music">
+        <div id="music" class="section">
+
+            <h2>My Favorite Music</h2>
+
+         <p class="music-intro">
+        Music is my way of expressing my feelings and finding inspiration.
+         </p>
+
+         <h3>🎵 This Is Me Trying</h3>
+
+        <p class="artist"> by: Taylor Swift</p>
+
+         <p class="music-note">
+            "A reminder to keep trying and never give up."
+         </p>
+    <div>
+   <video width="600" controls>
+  <source src="music-video.mp4" type="video/mp4">
+  <source src="music-video.mp4" type="video/ogg">
+</video>
+    </div>
+   
+     </div>
+</body>
